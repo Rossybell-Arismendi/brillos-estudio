@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brillos Estudio</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+    <!-- Navegacion -->
+    <nav>
+        <div class="nav-logo">Brillos <span>·</span> Estudio</div>
+        <a href="#turnos">Reservar turno</a>
+    </nav>
+
+    <!-- hero -->
+    <section id="hero">
+        <p class="hero-eyebrow">Nail Studio · Mendoza</p>
+        <h2>Tu belleza,<br>nuestra pasión</h2>
+        <p>Reservá tu turno online en segundos.<br>Resultados que hablan por sí solos.</p>
+        <a href="#turnos">Reservar mi turno</a>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios">
+        <p class="section-eyebrow">Lo que hacemos</p>
+        <h2>Nuestros servicios</h2>
+        <div class="servicios-lista">
+            <div class="servicio">
+                <div class="servicio-nombre">Esmaltado semipermanente</div>
+                <div class="servicio-linea"></div>
+                <div class="servicio-precio">$20.000</div>
+            </div>
+            <div class="servicio">
+                <div class="servicio-nombre">Capping gel</div>
+                <div class="servicio-linea"></div>
+                <div class="servicio-precio">$22.000</div>
+            </div>
+            <div class="servicio">
+                <div class="servicio-nombre">Esculpidas</div>
+                <div class="servicio-linea"></div>
+                <div class="servicio-precio">$26.000</div>
+            </div>
+            <div class="servicio">
+                <div class="servicio-nombre">Pedicure</div>
+                <div class="servicio-linea"></div>
+                <div class="servicio-precio">$21.000</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- formulario de Turnos  -->
+    <section id="turnos">
+        <p class="section-eyebrow">Agendá online</p>
+        <h2>Reservá tu turno</h2>
+        <p class="form-subtitulo">Completá los datos y te confirmamos por WhatsApp</p>
+        <form id="form-turno">
+            <div>
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" placeholder="Ej: María González">
+            </div>
+            <div>
+                <label for="telefono">Teléfono</label>
+                <input type="tel" id="telefono" placeholder="Ej: 2615XXXXXX">
+            </div>
+            <div class="campo-completo">
+                <label for="servicio">Servicio</label>
+                <select id="servicio">
+                    <option value="">Seleccioná un servicio</option>
+                    <option value="Esmaltado semipermanente">Esmaltado semipermanente — $20.000</option>
+                    <option value="Capping gel">Capping gel — $22.000</option>
+                    <option value="Esculpidas">Esculpidas — $26.000</option>
+                    <option value="Pedicure">Pedicure — $21.000</option>
+                </select>
+            </div>
+            <div>
+                <label for="fecha">Fecha</label>
+                <input type="date" id="fecha">
+            </div>
+            <div>
+                <label for="hora">Hora</label>
+                <select id="hora">
+                    <option value="">Seleccioná una hora</option>
+                    <option value="09:00">09:00 hs</option>
+                    <option value="10:00">10:00 hs</option>
+                    <option value="11:00">11:00 hs</option>
+                    <option value="12:00">12:00 hs</option>
+                    <option value="14:00">14:00 hs</option>
+                    <option value="15:00">15:00 hs</option>
+                    <option value="16:00">16:00 hs</option>
+                    <option value="17:00">17:00 hs</option>
+                </select>
+            </div>
+            <div class="campo-completo">
+                <button type="submit">Confirmar turno</button>
+            </div>
+        </form>
+    </section>
+
+    <footer>
+        <div class="footer-logo">Brillos · Estudio</div>
+        <div class="footer-tagline">"Cada detalle cuenta"</div>
+        <div class="footer-info">Mendoza, Argentina · 2025</div>
+        <div class="footer-badge">Nail Studio</div>
+    </footer>
+
+
+
+</body>
+
+</html>

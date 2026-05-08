@@ -1,0 +1,362 @@
+/* === VARIABLES === */
+:root {
+  --crema: #FAF8F5;
+  --crema-oscuro: #F5F0E8;
+  --dorado: #C9A96E;
+  --dorado-suave: #C9A96E22;
+  --marron: #2C1810;
+  --marron-medio: #5C4033;
+  --marron-suave: #8C7B6B;
+  --marron-claro: #B0A090;
+  --borde: #E8E0D5;
+  --borde-campo: #D5CAB8;
+}
+
+/* === RESET Y BASE === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: var(--crema);
+  color: var(--marron);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* === NAVEGACIÓN === */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 32px;
+  background: var(--crema);
+  border-bottom: 0.5px solid var(--borde);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-logo {
+  font-family: Georgia, serif;
+  font-size: 18px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--marron);
+}
+
+.nav-logo span {
+  color: var(--dorado);
+}
+
+nav a {
+  background: var(--dorado);
+  color: var(--crema);
+  padding: 8px 20px;
+  border-radius: 30px;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: background 0.2s;
+}
+
+nav a:hover {
+  background: var(--marron-medio);
+}
+
+/* === HERO === */
+#hero {
+  background: var(--crema-oscuro);
+  text-align: center;
+  padding: 64px 32px;
+  border-bottom: 0.5px solid var(--borde);
+}
+
+.hero-eyebrow {
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--dorado);
+  margin-bottom: 16px;
+}
+
+#hero h2 {
+  font-family: Georgia, serif;
+  font-size: 40px;
+  font-weight: 400;
+  color: var(--marron);
+  line-height: 1.2;
+  margin-bottom: 16px;
+  letter-spacing: 0.02em;
+}
+
+#hero p {
+  font-size: 15px;
+  color: var(--marron-suave);
+  margin-bottom: 32px;
+  line-height: 1.7;
+}
+
+#hero a {
+  display: inline-block;
+  background: var(--marron);
+  color: var(--crema);
+  padding: 14px 36px;
+  border-radius: 30px;
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  transition: background 0.2s;
+}
+
+#hero a:hover {
+  background: var(--marron-medio);
+}
+
+/* === SERVICIOS === */
+#servicios {
+  padding: 56px 32px;
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.section-eyebrow {
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--dorado);
+  margin-bottom: 8px;
+}
+
+#servicios h2 {
+  font-family: Georgia, serif;
+  font-size: 26px;
+  font-weight: 400;
+  color: var(--marron);
+  margin-bottom: 32px;
+}
+
+.servicios-lista {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+}
+
+.servicio {
+  background: #fff;
+  border: 0.5px solid var(--borde);
+  border-radius: 12px;
+  padding: 20px 16px;
+  transition: border-color 0.2s;
+}
+
+.servicio:hover {
+  border-color: var(--dorado);
+}
+
+.servicio-nombre {
+  font-size: 13px;
+  color: var(--marron);
+  margin-bottom: 12px;
+  line-height: 1.4;
+}
+
+.servicio-linea {
+  height: 0.5px;
+  background: var(--borde);
+  margin-bottom: 12px;
+}
+
+.servicio-precio {
+  font-family: Georgia, serif;
+  font-size: 20px;
+  color: var(--dorado);
+  font-weight: 400;
+}
+
+/* === DIVISOR === */
+.divisor {
+  height: 0.5px;
+  background: var(--borde);
+  margin: 0 32px;
+}
+
+/* === FORMULARIO === */
+#turnos {
+  background: #fff;
+  padding: 56px 32px;
+}
+
+#turnos .section-eyebrow {
+  text-align: center;
+}
+
+#turnos h2 {
+  font-family: Georgia, serif;
+  font-size: 26px;
+  font-weight: 400;
+  color: var(--marron);
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.form-subtitulo {
+  text-align: center;
+  font-size: 13px;
+  color: var(--marron-suave);
+  margin-bottom: 36px;
+  line-height: 1.6;
+}
+
+#form-turno {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+.campo-completo {
+  grid-column: 1 / -1;
+}
+
+#form-turno label {
+  display: block;
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--marron-suave);
+  margin-bottom: 6px;
+}
+
+#form-turno input,
+#form-turno select {
+  width: 100%;
+  padding: 10px 14px;
+  border: 0.5px solid var(--borde-campo);
+  border-radius: 8px;
+  font-size: 13px;
+  color: var(--marron);
+  background: var(--crema);
+  outline: none;
+  transition: border-color 0.2s;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+#form-turno input:focus,
+#form-turno select:focus {
+  border-color: var(--dorado);
+}
+
+#form-turno button {
+  width: 100%;
+  background: var(--dorado);
+  color: var(--crema);
+  border: none;
+  padding: 14px;
+  border-radius: 30px;
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+  font-family: 'Segoe UI', sans-serif;
+  transition: background 0.2s;
+}
+
+#form-turno button:hover {
+  background: var(--marron-medio);
+}
+
+/* === FOOTER === */
+footer {
+  background: var(--crema);
+  border-top: 1.5px solid var(--dorado);
+  padding: 40px 32px;
+  text-align: center;
+}
+
+.footer-logo {
+  font-family: Georgia, serif;
+  font-size: 22px;
+  color: var(--dorado);
+  letter-spacing: 0.15em;
+  margin-bottom: 8px;
+}
+
+.footer-tagline {
+  font-family: Georgia, serif;
+  font-size: 14px;
+  color: var(--marron-suave);
+  font-style: italic;
+  margin-bottom: 10px;
+  letter-spacing: 0.04em;
+}
+
+.footer-info {
+  font-size: 11px;
+  color: var(--marron-claro);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+.footer-badge {
+  display: inline-block;
+  background: var(--dorado-suave);
+  border: 0.5px solid var(--dorado);
+  border-radius: 20px;
+  padding: 4px 16px;
+  font-size: 10px;
+  color: var(--marron-medio);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 600px) {
+  nav {
+    padding: 14px 16px;
+  }
+
+  .nav-logo {
+    font-size: 14px;
+  }
+
+  #hero {
+    padding: 48px 20px;
+  }
+
+  #hero h2 {
+    font-size: 28px;
+  }
+
+  #servicios {
+    padding: 40px 20px;
+  }
+
+  .servicios-lista {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  #turnos {
+    padding: 40px 20px;
+  }
+
+  #form-turno {
+    grid-template-columns: 1fr;
+  }
+
+  .campo-completo {
+    grid-column: 1;
+  }
+
+  footer {
+    padding: 32px 20px;
+  }
+}
